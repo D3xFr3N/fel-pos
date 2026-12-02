@@ -1,7 +1,7 @@
 {
-    "version":  "0.6.40",
-    "build_date":  "2026-12-02 11:31:36",
-    "download_url":  "https://D3xFr3N.github.io/fel-pos/0.6.40/felpos-update-0.6.40.zip",
-    "sha256":  "50bab1436b95940056b5481a115db44b5adc11d43b9af846c64c9fb29b74ee15",
-    "release_notes":  "Actualizacion FEL POS v0.6.40\r\n\r\n- F5 vuelve al ticket pendiente despues de F6 (aunque el actual este vacio).\r\n- F5 ya no recarga la ventana de escritorio."
+    "version":  "0.6.41",
+    "build_date":  "2026-12-02 11:47:23",
+    "download_url":  "https://D3xFr3N.github.io/fel-pos/0.6.41/felpos-update-0.6.41.zip",
+    "sha256":  "e8cee1f4b1328746ea67b8eb973e3e8da0283c2a39c2846272618a46309f1666",
+    "release_notes":  "Actualizacion FEL POS v0.6.41"
 }
